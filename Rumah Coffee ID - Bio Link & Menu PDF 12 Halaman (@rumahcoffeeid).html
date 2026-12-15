@@ -1,0 +1,1762 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>@rumahcoffeeid — RUMAH COFFEE EST. 2025 | Rasau Jaya</title>
+  <meta name="description" content="Tautan resmi @rumahcoffeeid — RUMAH COFFEE (Est. 2025) Rasau Jaya, Kabupaten Kubu Raya. Buku Menu Digital 12 Halaman, Lokasi Google Maps, Instagram, dan WhatsApp 0896-5586-5685." />
+
+  <!-- Google Fonts: Playfair Display, Plus Jakarta Sans, Space Mono, dan Arvo -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Arvo:wght@700&family=Playfair+Display:ital,wght@0,600;0,700;0,800;1,600&family=Plus+Jakarta+Sans:wght@500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            obsidian: '#0A0A0A',
+            paperWhite: '#FFFFFF',
+            softPaper: '#FAFAFA',
+            inkGray: '#262626',
+          },
+          fontFamily: {
+            sans: ['"Plus Jakarta Sans"', 'system-ui', 'sans-serif'],
+            editorial: ['"Playfair Display"', 'Georgia', 'serif'],
+            mono: ['"Space Mono"', 'monospace'],
+            slab: ['"Arvo"', 'Georgia', 'serif'],
+          },
+          boxShadow: {
+            'brutal-white': '4px 4px 0px #FFFFFF',
+            'brutal-black': '4px 4px 0px #0A0A0A',
+            'pdf-sheet': '0 14px 40px rgba(0, 0, 0, 0.75)',
+          }
+        }
+      }
+    }
+  </script>
+
+  <style>
+    body {
+      min-height: 100vh;
+      background-color: #0A0A0A;
+      background-image:
+        radial-gradient(circle at 50% 0%, #191919 0%, #0A0A0A 52%, #050505 100%);
+      background-attachment: fixed;
+      font-family: 'Plus Jakarta Sans', sans-serif;
+      color: #FFFFFF;
+      -webkit-tap-highlight-color: transparent;
+    }
+
+    /* Tekstur halus monokrom pada latar belakang */
+    body::before {
+      content: "";
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      opacity: 0.04;
+      background-image: radial-gradient(#ffffff 0.75px, transparent 0.75px);
+      background-size: 16px 16px;
+      z-index: 0;
+    }
+
+    /* Lencana avatar putih bulat untuk Logo RUMAH COFFEE */
+    .logo-badge {
+      background-color: #FFFFFF;
+      border: 2px solid #FFFFFF;
+      box-shadow:
+        0 12px 32px rgba(0, 0, 0, 0.9),
+        0 0 0 4px rgba(255, 255, 255, 0.14);
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.22s ease;
+    }
+    .logo-badge:hover {
+      transform: scale(1.035);
+      box-shadow:
+        0 16px 38px rgba(0, 0, 0, 0.95),
+        0 0 0 5px rgba(255, 255, 255, 0.28);
+    }
+
+    /* Kartu tautan putih kontras tinggi bergaya Linktree */
+    .link-card {
+      background-color: #FFFFFF;
+      color: #0A0A0A;
+      border-radius: 16px;
+      border: 2px solid #0A0A0A;
+      box-shadow: 0 6px 20px rgba(0, 0, 0, 0.65), 0 0 0 1px rgba(255, 255, 255, 0.25);
+      transition: transform 0.16s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.16s ease, background-color 0.16s ease;
+    }
+    .link-card:hover {
+      transform: translateY(-2px);
+      background-color: #F7F7F7;
+      box-shadow: 0 10px 26px rgba(255, 255, 255, 0.15), 0 0 0 1.5px #FFFFFF;
+    }
+    .link-card:active {
+      transform: scale(0.985);
+    }
+
+    /* Kartu lembaran PDF 12 halaman */
+    .pdf-page {
+      background-color: #FFFFFF;
+      color: #0A0A0A;
+      border: 1px solid #D4D4D4;
+      border-radius: 6px;
+      box-shadow: 0 4px 18px rgba(0, 0, 0, 0.14);
+      position: relative;
+      overflow: hidden;
+    }
+
+    /* Garis titik-titik klasik katalog buku menu */
+    .menu-leader {
+      flex: 1;
+      border-bottom: 1.5px dotted #737373;
+      margin: 0 8px 4px 8px;
+      min-width: 16px;
+    }
+
+    /* Bingkai foto menu dalam buku katalog PDF (warna normal penuh) */
+    .menu-photo-frame {
+      position: relative;
+      overflow: hidden;
+      background-color: #F5F5F5;
+      cursor: zoom-in;
+    }
+    .menu-photo-frame img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 0.25s ease;
+    }
+    .menu-photo-frame:hover img {
+      transform: scale(1.03);
+    }
+
+    /* Custom scrollbar monokrom */
+    ::-webkit-scrollbar {
+      width: 6px;
+    }
+    ::-webkit-scrollbar-track {
+      background: #0A0A0A;
+    }
+    ::-webkit-scrollbar-thumb {
+      background: #404040;
+      border-radius: 9999px;
+    }
+  </style>
+</head>
+<body class="antialiased selection:bg-white selection:text-black relative">
+
+  <!-- TOAST NOTIFIKASI MONOKROM -->
+  <div id="toast" class="fixed top-5 left-1/2 -translate-x-1/2 z-[120] opacity-0 -translate-y-4 transition-all duration-300 pointer-events-none">
+    <div class="bg-white text-obsidian border-2 border-obsidian px-4 py-2 rounded-full shadow-xl flex items-center gap-2 text-xs sm:text-sm font-extrabold whitespace-nowrap">
+      <span class="w-2 h-2 rounded-full bg-obsidian animate-pulse"></span>
+      <span id="toast-msg">Tautan disalin</span>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- HALAMAN UTAMA BIO-LINK (@rumahcoffeeid)                               -->
+  <!-- ===================================================================== -->
+  <main id="bio-home" class="relative z-10 max-w-[480px] mx-auto px-4 pt-5 pb-28 flex flex-col items-center">
+
+    <!-- TOP BAR: TOMBOL QR/INFO (KIRI) & TOMBOL BAGIKAN (KANAN) -->
+    <div class="w-full flex items-center justify-between mb-3">
+      <button
+        onclick="openModal('modal-profil')"
+        aria-label="Info & Profil Rumah Coffee"
+        title="Profil & Sejarah Rumah Coffee"
+        class="w-10 h-10 rounded-full bg-white/10 hover:bg-white hover:text-obsidian border border-white/25 flex items-center justify-center text-white transition-all active:scale-90 backdrop-blur-sm"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="3" y="3" width="7" height="7" rx="1"/>
+          <rect x="14" y="3" width="7" height="7" rx="1"/>
+          <rect x="3" y="14" width="7" height="7" rx="1"/>
+          <path d="M14 14h3v3h-3zM18 18h3v3h-3zM18 14h3M14 18v3"/>
+        </svg>
+      </button>
+
+      <button
+        onclick="sharePageLink()"
+        aria-label="Bagikan Halaman"
+        title="Salin & Bagikan Tautan Ini"
+        class="w-10 h-10 rounded-full bg-white/10 hover:bg-white hover:text-obsidian border border-white/25 flex items-center justify-center text-white transition-all active:scale-90 backdrop-blur-sm"
+      >
+        <svg class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8" />
+          <polyline points="16 6 12 2 8 6" />
+          <line x1="12" y1="2" x2="12" y2="15" />
+        </svg>
+      </button>
+    </div>
+
+    <!-- HEADER PROFIL: EMBLEM LOGO VECTOR SVG RUMAH COFFEE EST. 2025 -->
+    <div class="flex flex-col items-center text-center mb-7">
+      <button
+        onclick="openModal('modal-profil')"
+        aria-label="Logo RUMAH COFFEE EST. 2025"
+        class="logo-badge w-[120px] h-[120px] rounded-full flex items-center justify-center p-2.5 mb-4 cursor-pointer overflow-hidden"
+      >
+        <!-- EMBLEM LOGO VEKTOR RUMAH COFFEE EST. 2025 (HITAM DI ATAS PUTIH) -->
+        <svg class="w-full h-full" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <defs>
+            <path id="rumahCurve" d="M 48,144 A 74,64 0 0,0 192,144" />
+          </defs>
+
+          <!-- Cerobong Asap di Sisi Kiri Atap -->
+          <path d="M 65 62 V 42 H 80 V 52" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+
+          <!-- Atap Rumah Puncak Ganda -->
+          <path d="M 46 76 L 109 32 L 172 76" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 121 40 L 136 32 L 194 74" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+
+          <!-- Bingkai Huruf U Tebal -->
+          <path d="M 61 82 V 136 C 61 174 87 198 120 198 C 153 198 179 174 179 136 V 82" stroke="#0A0A0A" stroke-width="11" stroke-linecap="butt" />
+
+          <!-- Tiga Garis Uap Kopi -->
+          <path d="M 111 97 C 115 90 107 83 112 75" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" />
+          <path d="M 120 96 C 125 88 116 80 122 71" stroke="#0A0A0A" stroke-width="3.8" stroke-linecap="round" />
+          <path d="M 129 98 C 133 91 126 85 130 78" stroke="#0A0A0A" stroke-width="3.5" stroke-linecap="round" />
+
+          <!-- Cangkir Kopi Hitam -->
+          <ellipse cx="118" cy="107" rx="23" ry="5.5" fill="#0A0A0A" />
+          <ellipse cx="118" cy="107" rx="18.5" ry="2.6" fill="#FFFFFF" />
+          <ellipse cx="118" cy="107.6" rx="15.5" ry="1.8" fill="#0A0A0A" />
+          <path d="M 95 108 C 95 127 104 137 118 137 C 132 137 141 127 141 108 Z" fill="#0A0A0A" />
+          <circle cx="102.5" cy="121" r="2.2" fill="#FFFFFF" />
+          <path d="M 140 112 C 153 110 155 127 139 129" stroke="#0A0A0A" stroke-width="4.8" stroke-linecap="round" />
+
+          <!-- Piring Tatakan Cangkir -->
+          <ellipse cx="118" cy="138" rx="34" ry="7.5" fill="#0A0A0A" />
+          <path d="M 91 137.5 C 102 142 134 142 145 137.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+
+          <!-- Biji-Biji Kopi Panggang -->
+          <g transform="translate(82, 86) rotate(28)"><ellipse cx="0" cy="0" rx="4.5" ry="6.5" fill="#0A0A0A" /><path d="M 0 -4.8 C 1.8 -1.5 -1.8 1.5 0 4.8" stroke="#FFFFFF" stroke-width="1.2" stroke-linecap="round" /></g>
+          <g transform="translate(98, 79) rotate(-15)"><ellipse cx="0" cy="0" rx="2.6" ry="3.8" fill="#0A0A0A" /><path d="M 0 -2.6 C 1 -0.8 -1 0.8 0 2.6" stroke="#FFFFFF" stroke-width="0.9" stroke-linecap="round" /></g>
+          <g transform="translate(94, 96) rotate(-32)"><ellipse cx="0" cy="0" rx="3.8" ry="5.5" fill="#0A0A0A" /><path d="M 0 -4 C 1.5 -1.2 -1.5 1.2 0 4" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" /></g>
+          <g transform="translate(80, 108) rotate(24)"><ellipse cx="0" cy="0" rx="4.2" ry="6" fill="#0A0A0A" /><path d="M 0 -4.3 C 1.6 -1.4 -1.6 1.4 0 4.3" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" /></g>
+          <g transform="translate(84, 123) rotate(-25)"><ellipse cx="0" cy="0" rx="3.2" ry="4.6" fill="#0A0A0A" /><path d="M 0 -3.2 C 1.2 -1 -1.2 1 0 3.2" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" /></g>
+          <g transform="translate(76, 136) rotate(30)"><ellipse cx="0" cy="0" rx="3.6" ry="5.2" fill="#0A0A0A" /><path d="M 0 -3.7 C 1.4 -1.1 -1.4 1.1 0 3.7" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" /></g>
+          <g transform="translate(141, 86) rotate(-22)"><ellipse cx="0" cy="0" rx="4.3" ry="6.2" fill="#0A0A0A" /><path d="M 0 -4.4 C 1.6 -1.4 -1.6 1.4 0 4.4" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" /></g>
+          <g transform="translate(157, 89) rotate(32)"><ellipse cx="0" cy="0" rx="3.5" ry="5" fill="#0A0A0A" /><path d="M 0 -3.5 C 1.3 -1.1 -1.3 1.1 0 3.5" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" /></g>
+          <g transform="translate(160, 104) rotate(-28)"><ellipse cx="0" cy="0" rx="4.2" ry="6" fill="#0A0A0A" /><path d="M 0 -4.3 C 1.6 -1.4 -1.6 1.4 0 4.3" stroke="#FFFFFF" stroke-width="1.1" stroke-linecap="round" /></g>
+          <g transform="translate(162, 125) rotate(22)"><ellipse cx="0" cy="0" rx="3.6" ry="5.2" fill="#0A0A0A" /><path d="M 0 -3.7 C 1.4 -1.1 -1.4 1.1 0 3.7" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" /></g>
+          <g transform="translate(163, 141) rotate(35)"><ellipse cx="0" cy="0" rx="2.4" ry="3.5" fill="#0A0A0A" /><path d="M 0 -2.4 C 0.9 -0.7 -0.9 0.7 0 2.4" stroke="#FFFFFF" stroke-width="0.8" stroke-linecap="round" /></g>
+          <g transform="translate(100, 154) rotate(18)"><ellipse cx="0" cy="0" rx="3.1" ry="4.5" fill="#0A0A0A" /><path d="M 0 -3.2 C 1.2 -1 -1.2 1 0 3.2" stroke="#FFFFFF" stroke-width="0.95" stroke-linecap="round" /></g>
+          <g transform="translate(119, 156) rotate(24)"><ellipse cx="0" cy="0" rx="3.3" ry="4.8" fill="#0A0A0A" /><path d="M 0 -3.4 C 1.3 -1.1 -1.3 1.1 0 3.4" stroke="#FFFFFF" stroke-width="1" stroke-linecap="round" /></g>
+          <g transform="translate(139, 153) rotate(-18)"><ellipse cx="0" cy="0" rx="3.1" ry="4.5" fill="#0A0A0A" /><path d="M 0 -3.2 C 1.2 -1 -1.2 1 0 3.2" stroke="#FFFFFF" stroke-width="0.95" stroke-linecap="round" /></g>
+
+          <!-- Tulisan Melengkung RUMAH COFFEE -->
+          <text fill="#0A0A0A" font-family="'Arvo', Georgia, serif" font-weight="700" font-size="14.2" letter-spacing="0.8">
+            <textPath href="#rumahCurve" startOffset="50%" text-anchor="middle">
+              RUMAH COFFEE
+            </textPath>
+          </text>
+
+          <!-- Tulisan — EST. 2025 — -->
+          <line x1="60" y1="214" x2="82" y2="214" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" />
+          <text x="120" y="219" fill="#0A0A0A" font-family="'Plus Jakarta Sans', sans-serif" font-weight="800" font-size="14.5" letter-spacing="1.2" text-anchor="middle">
+            EST. 2025
+          </text>
+          <line x1="158" y1="214" x2="180" y2="214" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" />
+        </svg>
+      </button>
+
+      <!-- Username & Subjudul Ringkas -->
+      <h1 class="text-white font-extrabold text-2xl sm:text-[26px] tracking-tight">
+        @rumahcoffeeid
+      </h1>
+      <p class="text-neutral-300 text-xs sm:text-[13px] font-semibold mt-1 tracking-wide">
+        Rasau Jaya, Kubu Raya • Buka Setiap Hari 09.00 – 23.00 WIB
+      </p>
+    </div>
+
+    <!-- =================================================================== -->
+    <!-- DERETAN 5 KARTU TAUTAN PUTIH BERGAYA LINKTREE                       -->
+    <!-- =================================================================== -->
+    <div class="w-full space-y-3.5">
+
+      <!-- KARTU 1 (UTAMA): Daftar Menu RUMAH COFFEE — 1 TAP LANGSUNG BUKA FILE 12 HALAMAN -->
+      <div
+        role="button"
+        tabindex="0"
+        onclick="openPdfMenuBook()"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openPdfMenuBook();}"
+        class="link-card flex items-center justify-between px-3 py-2.5 min-h-[62px] cursor-pointer group"
+      >
+        <div class="w-11 h-11 rounded-xl bg-obsidian text-white flex items-center justify-center shrink-0">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/>
+            <path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/>
+            <line x1="8" y1="7" x2="16" y2="7"/>
+            <line x1="8" y1="11" x2="14" y2="11"/>
+          </svg>
+        </div>
+        <div class="flex-1 text-center px-2">
+          <span class="block font-extrabold text-[14.5px] sm:text-[15.5px] text-obsidian leading-tight">
+            Daftar Menu RUMAH COFFEE
+          </span>
+          <span class="block text-[11px] font-medium text-neutral-600 mt-0.5">
+            Ketuk sekali untuk membuka menu lengkap (12 Halaman)
+          </span>
+        </div>
+        <button
+          type="button"
+          onclick="event.stopPropagation(); openShareSheet('Daftar Menu RUMAH COFFEE', window.location.origin + window.location.pathname + '#menu')"
+          aria-label="Opsi Tautan Menu"
+          class="w-9 h-9 rounded-full hover:bg-black/10 flex items-center justify-center text-neutral-600 shrink-0 transition-colors"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- KARTU 2: Lokasi RUMAH COFFEE (Google Maps) -->
+      <div
+        role="button"
+        tabindex="0"
+        onclick="openModal('modal-lokasi')"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('modal-lokasi');}"
+        class="link-card flex items-center justify-between px-3 py-2.5 min-h-[62px] cursor-pointer"
+      >
+        <div class="w-11 h-11 rounded-xl bg-white border border-neutral-300 flex items-center justify-center shrink-0 overflow-hidden shadow-xs">
+          <!-- Ikon Pin Google Maps Warna Normal (Merah, Kuning, Hijau, Biru) -->
+          <svg class="w-7 h-7" viewBox="0 0 24 24" fill="none">
+            <path d="M12 2C8.13 2 5 5.13 5 9c0 1.74.5 3.37 1.41 4.84.95 1.54 2.2 2.86 3.16 4.4.47.75.81 1.45 1.17 2.26.26.55.47 1.5 1.26 1.5s1-.95 1.26-1.5c.37-.81.7-1.51 1.17-2.26.96-1.53 2.21-2.85 3.16-4.4C18.5 12.37 19 10.74 19 9c0-3.87-3.13-7-7-7z" fill="#EA4335"/>
+            <path d="M12 2v12.2c1.6-2.4 4.2-4.6 5.59-6.36C18.5 6.37 16.5 2 12 2z" fill="#4285F4"/>
+            <path d="M6.41 13.84c.95 1.54 2.2 2.86 3.16 4.4.47.75.81 1.45 1.17 2.26.26.55.47 1.5 1.26 1.5V14.2c-1.8-.9-3.9-2.2-5.59-.36z" fill="#34A853"/>
+            <path d="M5 9c0 1.74.5 3.37 1.41 4.84 1.69-1.84 3.79-.54 5.59.36V2C8.13 2 5 5.13 5 9z" fill="#FBBC05"/>
+            <circle cx="12" cy="9" r="2.6" fill="#FFFFFF"/>
+          </svg>
+        </div>
+        <div class="flex-1 text-center px-2">
+          <span class="block font-extrabold text-[14px] sm:text-[15px] text-obsidian leading-snug">
+            Lokasi RUMAH COFFEE (Google Maps)
+          </span>
+          <span class="block text-[11px] font-medium text-neutral-600 mt-0.5">
+            Jl. Jenderal Sudirman, Desa Rasau Jaya Satu, Kubu Raya
+          </span>
+        </div>
+        <button
+          type="button"
+          onclick="event.stopPropagation(); openShareSheet('Lokasi RUMAH COFFEE (Google Maps)', 'https://www.google.com/maps/search/?api=1&query=RUMAH+COFFEE+Rasau+Jaya+Kubu+Raya')"
+          aria-label="Opsi Tautan Lokasi"
+          class="w-9 h-9 rounded-full hover:bg-black/10 flex items-center justify-center text-neutral-600 shrink-0 transition-colors"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
+          </svg>
+        </button>
+      </div>
+
+      <!-- KARTU 3: Instagram @rumahcoffeeid -->
+      <a
+        href="https://www.instagram.com/rumahcoffeeid?evlk=MThzdHlqdGFzbmMxdg=="
+        target="_blank"
+        rel="noopener noreferrer"
+        class="link-card flex items-center justify-between px-3 py-2.5 min-h-[62px] cursor-pointer"
+      >
+        <div class="w-11 h-11 rounded-xl bg-neutral-100 border border-neutral-300 flex items-center justify-center shrink-0 text-obsidian">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/>
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/>
+            <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+          </svg>
+        </div>
+        <div class="flex-1 text-center px-2">
+          <span class="block font-extrabold text-[14px] sm:text-[15px] text-obsidian leading-snug">
+            Instagram @rumahcoffeeid
+          </span>
+          <span class="block text-[11px] font-medium text-neutral-600 mt-0.5">
+            Update menu baru, promo &amp; suasana kedai ↗
+          </span>
+        </div>
+        <button
+          type="button"
+          onclick="event.preventDefault(); event.stopPropagation(); openShareSheet('Instagram @rumahcoffeeid', 'https://www.instagram.com/rumahcoffeeid?evlk=MThzdHlqdGFzbmMxdg==')"
+          aria-label="Opsi Tautan Instagram"
+          class="w-9 h-9 rounded-full hover:bg-black/10 flex items-center justify-center text-neutral-600 shrink-0 transition-colors"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
+          </svg>
+        </button>
+      </a>
+
+      <!-- KARTU 4: WhatsApp Pemesanan & Reservasi (Tautan Langsung ke 0896-5586-5685) -->
+      <a
+        href="https://wa.me/6289655865685?text=Halo%20RUMAH%20COFFEE%20Rasau%20Jaya%2C%20saya%20ingin%20memesan%20%2F%20reservasi..."
+        target="_blank"
+        rel="noopener noreferrer"
+        class="link-card flex items-center justify-between px-3 py-2.5 min-h-[62px] cursor-pointer"
+      >
+        <div class="w-11 h-11 rounded-xl bg-neutral-100 border border-neutral-300 flex items-center justify-center shrink-0 text-obsidian">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.332 4.986L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0 0 12.031 2zm5.822 14.283c-.246.693-1.428 1.326-1.986 1.409-.508.076-1.15.108-1.855-.116-.427-.136-.975-.318-1.678-.621-2.953-1.275-4.881-4.252-5.028-4.448-.147-.196-1.201-1.598-1.201-3.048 0-1.45.759-2.163 1.029-2.458.27-.295.589-.369.785-.369.196 0 .393.002.564.01.181.009.424-.069.663.506.246.59.835 2.038.909 2.186.074.147.123.319.025.515-.098.196-.147.319-.295.491-.147.172-.309.384-.442.515-.147.147-.301.307-.129.602.172.295.763 1.259 1.638 2.039 1.125 1.003 2.073 1.314 2.368 1.461.295.147.467.123.639-.074.172-.196.737-.86.933-1.155.196-.295.393-.246.663-.147.27.098 1.719.811 2.014.958.295.147.491.221.564.344.074.123.074.712-.172 1.405z"/>
+          </svg>
+        </div>
+        <div class="flex-1 text-center px-2">
+          <span class="block font-extrabold text-[14px] sm:text-[15px] text-obsidian leading-snug">
+            WhatsApp Pemesanan &amp; Reservasi
+          </span>
+          <span class="block text-[11px] font-medium text-neutral-600 mt-0.5">
+            0896-5586-5685 • Chat &amp; Booking Meja Langsung ↗
+          </span>
+        </div>
+        <button
+          type="button"
+          onclick="event.preventDefault(); event.stopPropagation(); openShareSheet('WhatsApp RUMAH COFFEE (0896-5586-5685)', 'https://wa.me/6289655865685')"
+          aria-label="Opsi Tautan WhatsApp"
+          class="w-9 h-9 rounded-full hover:bg-black/10 flex items-center justify-center text-neutral-600 shrink-0 transition-colors"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
+          </svg>
+        </button>
+      </a>
+
+      <!-- KARTU 5: Tentang RUMAH COFFEE -->
+      <div
+        role="button"
+        tabindex="0"
+        onclick="openModal('modal-profil')"
+        onkeydown="if(event.key==='Enter'||event.key===' '){event.preventDefault();openModal('modal-profil');}"
+        class="link-card flex items-center justify-between px-3 py-2.5 min-h-[62px] cursor-pointer"
+      >
+        <div class="w-11 h-11 rounded-xl bg-neutral-100 border border-neutral-300 flex items-center justify-center shrink-0 text-obsidian">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="10"/>
+            <line x1="12" y1="16" x2="12" y2="12"/>
+            <line x1="12" y1="8" x2="12.01" y2="8"/>
+          </svg>
+        </div>
+        <div class="flex-1 text-center px-2">
+          <span class="block font-extrabold text-[14px] sm:text-[15px] text-obsidian leading-snug">
+            Tentang RUMAH COFFEE
+          </span>
+          <span class="block text-[11px] font-medium text-neutral-600 mt-0.5">
+            Est. 2025 • Sugiarto &amp; Bupati Kubu Raya
+          </span>
+        </div>
+        <button
+          type="button"
+          onclick="event.stopPropagation(); openShareSheet('Tentang RUMAH COFFEE (Est. 2025)', window.location.href)"
+          aria-label="Opsi Tautan Profil"
+          class="w-9 h-9 rounded-full hover:bg-black/10 flex items-center justify-center text-neutral-600 shrink-0 transition-colors"
+        >
+          <svg class="w-4 h-4" viewBox="0 0 24 24" fill="currentColor">
+            <circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/>
+          </svg>
+        </button>
+      </div>
+
+    </div>
+
+    <!-- BARIS IKON SOSIAL MEDIA -->
+    <div class="mt-8 flex items-center justify-center gap-4">
+      <!-- 1. Instagram -->
+      <a
+        href="https://www.instagram.com/rumahcoffeeid?evlk=MThzdHlqdGFzbmMxdg=="
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="Instagram @rumahcoffeeid"
+        title="Instagram @rumahcoffeeid"
+        class="w-11 h-11 rounded-full bg-white/10 hover:bg-white hover:text-obsidian border border-white/25 flex items-center justify-center text-white transition-all hover:scale-110 active:scale-95"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/>
+        </svg>
+      </a>
+
+      <!-- 2. WhatsApp 0896-5586-5685 -->
+      <a
+        href="https://wa.me/6289655865685?text=Halo%20RUMAH%20COFFEE%20Rasau%20Jaya%2C%20saya%20ingin%20bertanya%20%2F%20memesan..."
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp 0896-5586-5685"
+        title="WhatsApp 0896-5586-5685"
+        class="w-11 h-11 rounded-full bg-white/10 hover:bg-white hover:text-obsidian border border-white/25 flex items-center justify-center text-white transition-all hover:scale-110 active:scale-95"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="currentColor">
+          <path d="M12.031 2c-5.516 0-9.969 4.453-9.969 9.969 0 1.758.459 3.473 1.332 4.986L2 22l5.184-1.359a9.93 9.93 0 0 0 4.847 1.258h.004c5.515 0 9.969-4.454 9.969-9.969 0-2.663-1.037-5.167-2.92-7.05A9.903 9.903 0 0 0 12.031 2zm5.822 14.283c-.246.693-1.428 1.326-1.986 1.409-.508.076-1.15.108-1.855-.116-.427-.136-.975-.318-1.678-.621-2.953-1.275-4.881-4.252-5.028-4.448-.147-.196-1.201-1.598-1.201-3.048 0-1.45.759-2.163 1.029-2.458.27-.295.589-.369.785-.369.196 0 .393.002.564.01.181.009.424-.069.663.506.246.59.835 2.038.909 2.186.074.147.123.319.025.515-.098.196-.147.319-.295.491-.147.172-.309.384-.442.515-.147.147-.301.307-.129.602.172.295.763 1.259 1.638 2.039 1.125 1.003 2.073 1.314 2.368 1.461.295.147.467.123.639-.074.172-.196.737-.86.933-1.155.196-.295.393-.246.663-.147.27.098 1.719.811 2.014.958.295.147.491.221.564.344.074.123.074.712-.172 1.405z"/>
+        </svg>
+      </a>
+
+      <!-- 3. Google Maps (Warna Normal) -->
+      <button
+        onclick="openModal('modal-lokasi')"
+        aria-label="Lokasi Google Maps RUMAH COFFEE"
+        title="Lokasi Google Maps RUMAH COFFEE"
+        class="w-11 h-11 rounded-full bg-white hover:scale-110 active:scale-95 border border-white flex items-center justify-center transition-all shadow-md"
+      >
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none">
+          <path d="M12 2C8.13 2 5 5.13 5 9c0 1.74.5 3.37 1.41 4.84.95 1.54 2.2 2.86 3.16 4.4.47.75.81 1.45 1.17 2.26.26.55.47 1.5 1.26 1.5s1-.95 1.26-1.5c.37-.81.7-1.51 1.17-2.26.96-1.53 2.21-2.85 3.16-4.4C18.5 12.37 19 10.74 19 9c0-3.87-3.13-7-7-7z" fill="#EA4335"/>
+          <path d="M12 2v12.2c1.6-2.4 4.2-4.6 5.59-6.36C18.5 6.37 16.5 2 12 2z" fill="#4285F4"/>
+          <path d="M6.41 13.84c.95 1.54 2.2 2.86 3.16 4.4.47.75.81 1.45 1.17 2.26.26.55.47 1.5 1.26 1.5V14.2c-1.8-.9-3.9-2.2-5.59-.36z" fill="#34A853"/>
+          <path d="M5 9c0 1.74.5 3.37 1.41 4.84 1.69-1.84 3.79-.54 5.59.36V2C8.13 2 5 5.13 5 9z" fill="#FBBC05"/>
+          <circle cx="12" cy="9" r="2.6" fill="#FFFFFF"/>
+        </svg>
+      </button>
+
+      <!-- 4. Bagikan -->
+      <button
+        onclick="sharePageLink()"
+        aria-label="Bagikan Halaman"
+        title="Bagikan Halaman"
+        class="w-11 h-11 rounded-full bg-white/10 hover:bg-white hover:text-obsidian border border-white/25 flex items-center justify-center text-white transition-all hover:scale-110 active:scale-95"
+      >
+        <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/>
+          <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"/><line x1="15.41" y1="6.51" x2="8.59" y2="10.49"/>
+        </svg>
+      </button>
+    </div>
+
+    <!-- FOOTER RINGKAS -->
+    <footer class="mt-8 text-center space-y-1.5">
+      <div class="flex items-center justify-center gap-3 text-[11px] text-neutral-400 font-medium">
+        <button onclick="openPdfMenuBook()" class="hover:text-white transition-colors">Menu 12 Hal</button>
+        <span>•</span>
+        <button onclick="openModal('modal-lokasi')" class="hover:text-white transition-colors">Rasau Jaya Satu</button>
+        <span>•</span>
+        <a href="https://wa.me/6289655865685" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors">0896-5586-5685</a>
+      </div>
+      <p class="font-mono text-[10.5px] font-bold tracking-widest uppercase text-neutral-300">
+        RUMAH COFFEE — EST. 2025
+      </p>
+    </footer>
+  </main>
+
+  <!-- FLOATING BOTTOM WHITE PILL BADGE: rumahcoffee.id -->
+  <div id="floating-domain-pill" class="fixed bottom-5 left-1/2 -translate-x-1/2 z-40 transition-all duration-300">
+    <div class="bg-white text-obsidian border-2 border-obsidian shadow-2xl rounded-full pl-3.5 pr-2.5 py-2 flex items-center gap-2.5">
+      <button onclick="openModal('modal-profil')" class="flex items-center gap-2 text-[13px] sm:text-[14px] font-extrabold tracking-tight text-obsidian hover:opacity-75">
+        <svg class="w-5 h-5 shrink-0" viewBox="0 0 240 240" fill="none">
+          <path d="M 46 76 L 109 32 L 172 76" stroke="#0A0A0A" stroke-width="14" stroke-linecap="round" stroke-linejoin="round" />
+          <path d="M 61 82 V 136 C 61 174 87 198 120 198 C 153 198 179 174 179 136 V 82" stroke="#0A0A0A" stroke-width="16" />
+          <path d="M 94 108 C 94 128 104 139 119 139 C 134 139 144 128 144 108 Z" fill="#0A0A0A" />
+          <ellipse cx="119" cy="142" rx="34" ry="8" fill="#0A0A0A" />
+        </svg>
+        <span>rumahcoffee.id</span>
+      </button>
+      <button
+        onclick="document.getElementById('floating-domain-pill').classList.add('opacity-0', 'pointer-events-none', 'translate-y-4')"
+        aria-label="Tutup Pill"
+        class="w-5 h-5 rounded-full hover:bg-black/10 flex items-center justify-center text-neutral-600 text-xs font-bold"
+      >
+        ✕
+      </button>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- TAMPILAN FILE PDF 12 HALAMAN MURNI (LATAR ABU-ABU #E5E5E5)            -->
+  <!-- ===================================================================== -->
+  <div id="pdf-book-overlay" class="fixed inset-0 z-[70] hidden bg-[#E5E5E5] text-obsidian overflow-y-auto">
+    
+    <!-- BAR ATAS PDF VIEWER SEDERHANA -->
+    <header class="sticky top-0 z-30 bg-[#171717] text-white border-b border-neutral-800 shadow-md">
+      <div class="max-w-[520px] mx-auto px-3 sm:px-4 py-2.5 flex items-center justify-between gap-2">
+        <button
+          onclick="closePdfMenuBook()"
+          class="px-3.5 py-1.5 rounded-full bg-white text-obsidian hover:bg-neutral-200 font-extrabold text-xs flex items-center gap-1.5 transition-colors shrink-0"
+        >
+          <span>←</span>
+          <span>Kembali</span>
+        </button>
+
+        <span class="font-bold text-xs sm:text-sm tracking-tight text-white truncate">
+          Menu Digital RC (12 Halaman)
+        </span>
+
+        <span id="pdf-page-indicator" class="px-2.5 py-1 rounded bg-white/15 font-mono text-[11px] font-bold text-white shrink-0">
+          1 / 12
+        </span>
+      </div>
+    </header>
+
+    <!-- KONTAINER 12 LEMBAR PDF APA ADANYA -->
+    <div id="pdf-pages-container" class="max-w-[520px] mx-auto px-3 sm:px-4 py-5 pb-16 space-y-5">
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 1: COVER                                                  -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-1" data-page="1" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <!-- Top Strip sesuai Page 1 PDF -->
+        <div class="flex items-center justify-between gap-3">
+          <div class="bg-obsidian text-white rounded-r-full rounded-l-xl px-4 py-2.5 flex items-center gap-3">
+            <div class="leading-none">
+              <span class="block font-slab font-bold text-sm sm:text-base tracking-wide">RUMAH</span>
+              <span class="block font-slab font-bold text-sm sm:text-base tracking-wide">COFFEE</span>
+            </div>
+            <!-- Ilustrasi 2 gelas kopi bersulang -->
+            <svg class="w-10 h-9 text-white shrink-0" viewBox="0 0 64 56" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22h16l-2 20H14l-2-20z"/>
+              <path d="M10 18h20v4H10z"/>
+              <path d="M36 16h18l-2 22H38l-2-22z"/>
+              <path d="M34 12h22v4H34z"/>
+              <path d="M6 10l3 3M31 6v4"/>
+            </svg>
+          </div>
+          <span class="font-mono text-[11px] font-bold text-neutral-500">1 / 12</span>
+        </div>
+
+        <!-- Tengah: Emblem Logo Utama + Ilustrasi Biji Kopi Line-Art -->
+        <div class="my-6 flex flex-col items-center text-center relative">
+          <!-- Ilustrasi biji kopi line-art kiri & kanan -->
+          <svg class="w-16 h-16 text-neutral-400 absolute left-0 top-0 -rotate-12 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+            <ellipse cx="32" cy="32" rx="18" ry="26"/>
+            <path d="M32 8c5 14-5 34 0 48"/>
+          </svg>
+          <svg class="w-16 h-16 text-neutral-400 absolute right-0 bottom-0 rotate-12 pointer-events-none" viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2">
+            <ellipse cx="32" cy="32" rx="18" ry="26"/>
+            <path d="M32 8c5 14-5 34 0 48"/>
+          </svg>
+
+          <!-- Logo Utama RUMAH COFFEE -->
+          <svg class="w-44 h-44 sm:w-48 sm:h-48" viewBox="0 0 240 240" fill="none">
+            <defs>
+              <path id="coverCurve" d="M 48,144 A 74,64 0 0,0 192,144" />
+            </defs>
+            <path d="M 65 62 V 42 H 80 V 52" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 46 76 L 109 32 L 172 76" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 121 40 L 136 32 L 194 74" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 61 82 V 136 C 61 174 87 198 120 198 C 153 198 179 174 179 136 V 82" stroke="#0A0A0A" stroke-width="11" />
+            <path d="M 111 97 C 115 90 107 83 112 75" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" />
+            <path d="M 120 96 C 125 88 116 80 122 71" stroke="#0A0A0A" stroke-width="3.8" stroke-linecap="round" />
+            <path d="M 129 98 C 133 91 126 85 130 78" stroke="#0A0A0A" stroke-width="3.5" stroke-linecap="round" />
+            <ellipse cx="118" cy="107" rx="23" ry="5.5" fill="#0A0A0A" />
+            <ellipse cx="118" cy="107" rx="18.5" ry="2.6" fill="#FFFFFF" />
+            <ellipse cx="118" cy="107.6" rx="15.5" ry="1.8" fill="#0A0A0A" />
+            <path d="M 95 108 C 95 127 104 137 118 137 C 132 137 141 127 141 108 Z" fill="#0A0A0A" />
+            <circle cx="102.5" cy="121" r="2.2" fill="#FFFFFF" />
+            <path d="M 140 112 C 153 110 155 127 139 129" stroke="#0A0A0A" stroke-width="4.8" stroke-linecap="round" />
+            <ellipse cx="118" cy="138" rx="34" ry="7.5" fill="#0A0A0A" />
+            <path d="M 91 137.5 C 102 142 134 142 145 137.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+            <g transform="translate(82, 86) rotate(28)"><ellipse cx="0" cy="0" rx="4.5" ry="6.5" fill="#0A0A0A" /><path d="M 0 -4.8 C 1.8 -1.5 -1.8 1.5 0 4.8" stroke="#FFFFFF" stroke-width="1.2" /></g>
+            <g transform="translate(94, 96) rotate(-32)"><ellipse cx="0" cy="0" rx="3.8" ry="5.5" fill="#0A0A0A" /><path d="M 0 -4 C 1.5 -1.2 -1.5 1.2 0 4" stroke="#FFFFFF" stroke-width="1.1" /></g>
+            <g transform="translate(80, 108) rotate(24)"><ellipse cx="0" cy="0" rx="4.2" ry="6" fill="#0A0A0A" /><path d="M 0 -4.3 C 1.6 -1.4 -1.6 1.4 0 4.3" stroke="#FFFFFF" stroke-width="1.1" /></g>
+            <g transform="translate(141, 86) rotate(-22)"><ellipse cx="0" cy="0" rx="4.3" ry="6.2" fill="#0A0A0A" /><path d="M 0 -4.4 C 1.6 -1.4 -1.6 1.4 0 4.4" stroke="#FFFFFF" stroke-width="1.1" /></g>
+            <g transform="translate(160, 104) rotate(-28)"><ellipse cx="0" cy="0" rx="4.2" ry="6" fill="#0A0A0A" /><path d="M 0 -4.3 C 1.6 -1.4 -1.6 1.4 0 4.3" stroke="#FFFFFF" stroke-width="1.1" /></g>
+            <g transform="translate(100, 154) rotate(18)"><ellipse cx="0" cy="0" rx="3.1" ry="4.5" fill="#0A0A0A" /><path d="M 0 -3.2 C 1.2 -1 -1.2 1 0 3.2" stroke="#FFFFFF" stroke-width="0.95" /></g>
+            <g transform="translate(119, 156) rotate(24)"><ellipse cx="0" cy="0" rx="3.3" ry="4.8" fill="#0A0A0A" /><path d="M 0 -3.4 C 1.3 -1.1 -1.3 1.1 0 3.4" stroke="#FFFFFF" stroke-width="1" /></g>
+            <g transform="translate(139, 153) rotate(-18)"><ellipse cx="0" cy="0" rx="3.1" ry="4.5" fill="#0A0A0A" /><path d="M 0 -3.2 C 1.2 -1 -1.2 1 0 3.2" stroke="#FFFFFF" stroke-width="0.95" /></g>
+            <text fill="#0A0A0A" font-family="'Arvo', Georgia, serif" font-weight="700" font-size="14.2" letter-spacing="0.8">
+              <textPath href="#coverCurve" startOffset="50%" text-anchor="middle">RUMAH COFFEE</textPath>
+            </text>
+          </svg>
+
+          <h2 class="font-editorial font-extrabold text-3xl sm:text-4xl tracking-tight text-obsidian mt-1">
+            RUMAH COFFEE
+          </h2>
+          <p class="mt-2 font-mono text-sm sm:text-base font-bold tracking-[0.28em] uppercase text-obsidian">
+            DAFTAR MENU
+          </p>
+        </div>
+
+        <!-- Bawah Cover -->
+        <div class="border-t border-neutral-300 pt-3 flex items-center justify-between text-[11px] font-mono text-neutral-500">
+          <span>RUMAH COFFEE</span>
+          <span>EST. 2025</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 2: NEW MENU (MONT BLANC)                                  -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-2" data-page="2" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-start justify-between mb-4">
+            <div>
+              <p class="font-editorial italic text-lg sm:text-xl text-neutral-700 leading-none">just dropped,</p>
+              <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian mt-0.5">
+                MONT BLANC
+              </h3>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">2 / 12</span>
+          </div>
+
+          <!-- 2 Foto Besar di Bagian Atas sesuai Page 2 PDF -->
+          <div class="grid grid-cols-2 gap-3 mb-6">
+            <div onclick="openPhotoLightbox(this)" data-caption="Mont Blanc — 20k" class="menu-photo-frame h-44 sm:h-52 rounded-2xl border border-neutral-300">
+              <img
+                src="https://images.unsplash.com/photo-1514432324607-a09d9b4aefdd?auto=format&fit=crop&w=600&q=80"
+                alt="Mont Blanc"
+                loading="lazy"
+                onerror="handleMenuImgError(this, 'Mont Blanc')"
+              />
+            </div>
+
+            <div onclick="openPhotoLightbox(this)" data-caption="Signature Rumah Coffee — 19k" class="menu-photo-frame h-44 sm:h-52 rounded-2xl border border-neutral-300">
+              <img
+                src="https://images.unsplash.com/photo-1461023058943-07fcbe16d735?auto=format&fit=crop&w=600&q=80"
+                alt="Signature Rumah Coffee"
+                loading="lazy"
+                onerror="handleMenuImgError(this, 'Signature Rumah Coffee')"
+              />
+            </div>
+          </div>
+
+          <!-- Judul NEW MENU & Daftar Harga -->
+          <h4 class="font-editorial font-extrabold text-xl sm:text-2xl tracking-tight text-obsidian border-b-2 border-obsidian pb-2 mb-4">
+            NEW MENU
+          </h4>
+
+          <div class="space-y-3.5">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Mont Blanc</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">20k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Signature Rumah Coffee</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">19k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Mango Lagoon</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 2</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 3: CLASSIC COFFEE                                         -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-3" data-page="3" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              CLASSIC COFFEE
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">3 / 12</span>
+          </div>
+
+          <!-- Foto Utama Arch Frame Latte Art Cangkir Hitam seperti Page 3 PDF -->
+          <div
+            onclick="openPhotoLightbox(this)"
+            data-caption="Classic Coffee"
+            class="menu-photo-frame w-full max-w-[250px] h-52 mx-auto mb-6 rounded-t-full rounded-b-xl border border-neutral-300"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1534778101976-62847782c213?auto=format&fit=crop&w=700&q=80"
+              alt="Classic Coffee Latte Art Cangkir Hitam"
+              loading="lazy"
+              onerror="handleMenuImgError(this, 'Classic Coffee')"
+            />
+          </div>
+
+          <!-- Daftar 6 Item CLASSIC COFFEE -->
+          <div class="space-y-3">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Espresso</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">8k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Americano</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">10k/13k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Latte</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">16k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Con Hielo</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Susu</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">12k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Hitam</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">10k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 3</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 4: CREAMY COFFEE                                          -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-4" data-page="4" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-start justify-between border-b-2 border-obsidian pb-3 mb-5">
+            <div>
+              <p class="font-mono text-[10.5px] font-bold tracking-widest uppercase text-neutral-600">
+                RUMAH COFFEE — Premium Experience.
+              </p>
+              <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian mt-1">
+                CREAMY COFFEE
+              </h3>
+            </div>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">4 / 12</span>
+          </div>
+
+          <!-- Daftar 9 Item CREAMY COFFEE persis seperti PDF -->
+          <div class="space-y-3.5">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Signature Rumah Coffee</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">19k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Rumah</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">14k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Gula Aren</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Pandan</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Butterschot</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Caramel</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Cream Cheese</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Klepon</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kopi Oreo</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-300 flex items-center justify-between text-[10.5px] font-mono text-neutral-600">
+          <span>RUMAH COFFEE — Premium Experience.</span>
+          <span>4 / 12</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 5: NON COFFEE                                             -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-5" data-page="5" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              NON COFFEE
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">5 / 12</span>
+          </div>
+
+          <!-- Bingkai Lengkung 2 Cup Iced Matcha & Iced Chocolate sesuai Page 5 PDF -->
+          <div class="w-full max-w-[280px] mx-auto mb-6">
+            <div class="grid grid-cols-2 gap-2.5">
+              <div
+                onclick="openPhotoLightbox(this)"
+                data-caption="Matcha Latte — 18k"
+                class="menu-photo-frame h-44 rounded-tl-[80px] rounded-tr-xl rounded-b-xl border border-neutral-300"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1515823064-d6e0c04616a7?auto=format&fit=crop&w=600&q=80"
+                  alt="Matcha Latte"
+                  loading="lazy"
+                  onerror="handleMenuImgError(this, 'Matcha Latte')"
+                />
+              </div>
+
+              <div
+                onclick="openPhotoLightbox(this)"
+                data-caption="Chocolate — 18k"
+                class="menu-photo-frame h-44 rounded-tr-[80px] rounded-tl-xl rounded-b-xl border border-neutral-300"
+              >
+                <img
+                  src="https://images.unsplash.com/photo-1542990253-0d0f5be5f0ed?auto=format&fit=crop&w=600&q=80"
+                  alt="Chocolate"
+                  loading="lazy"
+                  onerror="handleMenuImgError(this, 'Chocolate')"
+                />
+              </div>
+            </div>
+          </div>
+
+          <!-- Daftar 5 Item NON COFFEE -->
+          <div class="space-y-3">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Chocolate</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Matcha Latte</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Red Velvet</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Taro</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Cookies&amp;Cream</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 5</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 6: BLACK SERIES                                           -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-6" data-page="6" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              BLACK SERIES
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">6 / 12</span>
+          </div>
+
+          <!-- Foto Kopi Dingin dengan Irisan Jeruk Kering sesuai Page 6 PDF -->
+          <div
+            onclick="openPhotoLightbox(this)"
+            data-caption="Black Series"
+            class="menu-photo-frame w-full h-48 rounded-2xl border border-neutral-300 mb-5"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1517701604599-bb29b565090c?auto=format&fit=crop&w=800&q=80"
+              alt="Black Series"
+              loading="lazy"
+              onerror="handleMenuImgError(this, 'Black Series')"
+            />
+          </div>
+
+          <!-- Daftar 3 Item BLACK SERIES & Keterangan Asli PDF -->
+          <div class="space-y-4">
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Mont Blanc</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">20k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                (Perpaduan antara espresso dan jus jeruk yang dipadukan dengan whipping cream diatasnya)
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Berrycano</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                (Perpaduan antara espresso dan sirup raspberry yang dibuat dengan cara dishake)
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Peachicano</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-1 leading-relaxed">
+                (Perpaduan antara espresso dan sirup peach yang dibuat dengan cara dishake)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 6</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 7: MOCKTAIL                                               -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-7" data-page="7" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              MOCKTAIL
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">7 / 12</span>
+          </div>
+
+          <!-- Galeri 4 Gelas Mocktail Warna-Warni sesuai Page 7 PDF -->
+          <div class="grid grid-cols-4 gap-2 mb-5">
+            <div onclick="openPhotoLightbox(this)" data-caption="Blue Ocean — 18k" class="text-center">
+              <div class="menu-photo-frame h-28 rounded-xl border border-neutral-300">
+                <img
+                  src="https://images.unsplash.com/photo-1551024709-8f23befc6f87?auto=format&fit=crop&w=500&q=80"
+                  alt="Blue Ocean"
+                  loading="lazy"
+                  onerror="handleMenuImgError(this, 'Blue Ocean')"
+                />
+              </div>
+              <span class="block font-editorial italic text-[11px] font-bold mt-1 text-obsidian">Blue Ocean</span>
+            </div>
+
+            <div onclick="openPhotoLightbox(this)" data-caption="Velvet Lychee — 18k" class="text-center">
+              <div class="menu-photo-frame h-28 rounded-xl border border-neutral-300">
+                <img
+                  src="https://images.unsplash.com/photo-1544145945-f90425340c7e?auto=format&fit=crop&w=500&q=80"
+                  alt="Velvet Lychee"
+                  loading="lazy"
+                  onerror="handleMenuImgError(this, 'Velvet Lychee')"
+                />
+              </div>
+              <span class="block font-editorial italic text-[11px] font-bold mt-1 text-obsidian">Velvet Lychee</span>
+            </div>
+
+            <div onclick="openPhotoLightbox(this)" data-caption="Pink Paradise — 18k" class="text-center">
+              <div class="menu-photo-frame h-28 rounded-xl border border-neutral-300">
+                <img
+                  src="https://images.unsplash.com/photo-1497534446932-c925b458314e?auto=format&fit=crop&w=500&q=80"
+                  alt="Pink Paradise"
+                  loading="lazy"
+                  onerror="handleMenuImgError(this, 'Pink Paradise')"
+                />
+              </div>
+              <span class="block font-editorial italic text-[11px] font-bold mt-1 text-obsidian">Pink Paradise</span>
+            </div>
+
+            <div onclick="openPhotoLightbox(this)" data-caption="Mango Lagoon — 18k" class="text-center">
+              <div class="menu-photo-frame h-28 rounded-xl border border-neutral-300">
+                <img
+                  src="https://images.unsplash.com/photo-1513558161293-cdaf765ed2fd?auto=format&fit=crop&w=500&q=80"
+                  alt="Mango Lagoon"
+                  loading="lazy"
+                  onerror="handleMenuImgError(this, 'Mango Lagoon')"
+                />
+              </div>
+              <span class="block font-editorial italic text-[11px] font-bold mt-1 text-obsidian">Mango Lagoon</span>
+            </div>
+          </div>
+
+          <!-- Daftar 4 Item MOCKTAIL & Keterangan Asli PDF -->
+          <div class="space-y-3.5">
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Blue Ocean</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-0.5 leading-relaxed">
+                (Perpaduan antara sirup jeruk blue lagoon, raspberry, dan dipadukan dengan air soda)
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Mango Lagoon</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-0.5 leading-relaxed">
+                (Perpaaduan antara sirup mangga, jeruk blue lagoon, dan dipadukan dengan air soda)
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Velvet Lychee</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-0.5 leading-relaxed">
+                (Perpaduan antara sirup leci, raspberry, dan dipadukan dengan air soda)
+              </p>
+            </div>
+
+            <div>
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Pink Paradise</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+              </div>
+              <p class="text-xs text-neutral-600 mt-0.5 leading-relaxed">
+                (Perpaduan antara sirup raspberry dan SKM yang dipadukan dengan air soda)
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 7</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 8: TEA SERIES & ADD ON                                    -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-8" data-page="8" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-obsidian pb-3 mb-5">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              TEA SERIES
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">8 / 12</span>
+          </div>
+
+          <!-- TEA SERIES (4 Item) -->
+          <div class="space-y-3.5 mb-8">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Thai Tea</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">16k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Mango Tea</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">16k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Lemon Tea</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">13k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Tea</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">10k</span>
+            </div>
+          </div>
+
+          <!-- ADD ON (3 Item) -->
+          <div class="border-t-2 border-obsidian pt-5">
+            <h4 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian mb-4">
+              ADD ON
+            </h4>
+            <div class="space-y-3.5">
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Extra shot</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">5k</span>
+              </div>
+
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Mineral</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">7k</span>
+              </div>
+
+              <div class="flex items-baseline">
+                <span class="font-bold text-sm sm:text-base text-obsidian">Es Batu</span>
+                <span class="menu-leader"></span>
+                <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">4k</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 8</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 9: MAKANAN BERAT                                          -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-9" data-page="9" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-obsidian pb-3 mb-6">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              MAKANAN BERAT
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">9 / 12</span>
+          </div>
+
+          <!-- Daftar 5 Item MAKANAN BERAT persis seperti Page 9 PDF -->
+          <div class="space-y-4">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Nasi Goreng Kampung</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kwetiaw Goreng (NEW MENU)</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">17k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Nasi Ayam Lengkuas</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">25k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Mie Bangladesh</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">15k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Mie Kuah</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">14k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 9</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 10: MAKANAN RINGAN                                        -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-10" data-page="10" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between border-b-2 border-obsidian pb-3 mb-6">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              MAKANAN RINGAN
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">10 / 12</span>
+          </div>
+
+          <!-- Daftar 7 Item MAKANAN RINGAN persis seperti Page 10 PDF -->
+          <div class="space-y-4">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Risol Mayo</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">12k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Tahu Cabe Garam</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">12k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Kentang Goreng</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">14k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Tahu Walik</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">14k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Ubi Goreng</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">14k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Pisang Goreng</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">12k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Mix Platter (NEW MENU)</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">18k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 10</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 11: NEW DIMSUM                                            -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-11" data-page="11" class="pdf-page p-6 sm:p-8 flex flex-col justify-between min-h-[560px]">
+        <div>
+          <div class="flex items-center justify-between mb-4">
+            <h3 class="font-editorial font-extrabold text-2xl sm:text-3xl tracking-tight text-obsidian">
+              NEW DIMSUM
+            </h3>
+            <span class="font-mono text-[11px] font-bold text-neutral-500">11 / 12</span>
+          </div>
+
+          <!-- Foto Dimsum Siomay & Hakau dalam Kukusan Bambu sesuai Page 11 PDF -->
+          <div
+            onclick="openPhotoLightbox(this)"
+            data-caption="NEW DIMSUM"
+            class="menu-photo-frame w-full h-52 rounded-2xl border border-neutral-300 mb-5"
+          >
+            <img
+              src="https://images.unsplash.com/photo-1563245372-f21724e3856d?auto=format&fit=crop&w=800&q=80"
+              alt="Dimsum Siomay dan Hakau Kukusan Bambu"
+              loading="lazy"
+              onerror="handleMenuImgError(this, 'NEW DIMSUM')"
+            />
+          </div>
+
+          <!-- Daftar 4 Item DIMSUM -->
+          <div class="space-y-3.5">
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Siomay (4pcs)</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">15K</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Hakau (3pcs)</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">15K</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Lumpia Steam (3pcs)</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">15k</span>
+            </div>
+
+            <div class="flex items-baseline">
+              <span class="font-bold text-sm sm:text-base text-obsidian">Lumpia Ayam Jamur (3pcs)</span>
+              <span class="menu-leader"></span>
+              <span class="font-mono font-bold text-sm sm:text-base text-obsidian shrink-0">15k</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-6 pt-3 border-t border-neutral-200 flex items-center justify-between text-[10.5px] font-mono text-neutral-400">
+          <span>RUMAH COFFEE</span>
+          <span>HALAMAN 11</span>
+        </div>
+      </section>
+
+      <!-- ================================================================= -->
+      <!-- HALAMAN 12: PENUTUP                                               -->
+      <!-- ================================================================= -->
+      <section id="pdf-page-12" data-page="12" class="pdf-page p-6 sm:p-8 text-center flex flex-col items-center justify-between min-h-[560px]">
+        <div class="w-full flex items-center justify-between border-b border-neutral-200 pb-3">
+          <span class="font-mono text-[10.5px] font-bold tracking-widest uppercase text-neutral-400">RUMAH COFFEE</span>
+          <span class="font-mono text-[11px] font-bold text-neutral-500">12 / 12</span>
+        </div>
+
+        <div class="my-8 flex flex-col items-center">
+          <h3 class="font-editorial font-extrabold text-3xl sm:text-4xl tracking-tight text-obsidian">
+            THANK YOU
+          </h3>
+          <p class="font-editorial italic text-base sm:text-lg text-neutral-700 mt-1.5">
+            Enjoy Your Drink &amp; Come Again!
+          </p>
+
+          <!-- Logo RUMAH COFFEE -->
+          <svg class="w-36 h-36 mt-6" viewBox="0 0 240 240" fill="none">
+            <defs>
+              <path id="closingCurve" d="M 48,144 A 74,64 0 0,0 192,144" />
+            </defs>
+            <path d="M 65 62 V 42 H 80 V 52" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 46 76 L 109 32 L 172 76" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 121 40 L 136 32 L 194 74" stroke="#0A0A0A" stroke-width="6.5" stroke-linecap="round" stroke-linejoin="round" />
+            <path d="M 61 82 V 136 C 61 174 87 198 120 198 C 153 198 179 174 179 136 V 82" stroke="#0A0A0A" stroke-width="11" />
+            <path d="M 111 97 C 115 90 107 83 112 75" stroke="#0A0A0A" stroke-width="3.6" stroke-linecap="round" />
+            <path d="M 120 96 C 125 88 116 80 122 71" stroke="#0A0A0A" stroke-width="3.8" stroke-linecap="round" />
+            <path d="M 129 98 C 133 91 126 85 130 78" stroke="#0A0A0A" stroke-width="3.5" stroke-linecap="round" />
+            <ellipse cx="118" cy="107" rx="23" ry="5.5" fill="#0A0A0A" />
+            <ellipse cx="118" cy="107" rx="18.5" ry="2.6" fill="#FFFFFF" />
+            <ellipse cx="118" cy="107.6" rx="15.5" ry="1.8" fill="#0A0A0A" />
+            <path d="M 95 108 C 95 127 104 137 118 137 C 132 137 141 127 141 108 Z" fill="#0A0A0A" />
+            <circle cx="102.5" cy="121" r="2.2" fill="#FFFFFF" />
+            <path d="M 140 112 C 153 110 155 127 139 129" stroke="#0A0A0A" stroke-width="4.8" stroke-linecap="round" />
+            <ellipse cx="118" cy="138" rx="34" ry="7.5" fill="#0A0A0A" />
+            <path d="M 91 137.5 C 102 142 134 142 145 137.5" stroke="#FFFFFF" stroke-width="1.6" stroke-linecap="round" />
+            <text fill="#0A0A0A" font-family="'Arvo', Georgia, serif" font-weight="700" font-size="14.2" letter-spacing="0.8">
+              <textPath href="#closingCurve" startOffset="50%" text-anchor="middle">RUMAH COFFEE</textPath>
+            </text>
+          </svg>
+        </div>
+
+        <p class="font-mono text-[10.5px] font-bold tracking-widest uppercase text-neutral-500">
+          RUMAH COFFEE • EST. 2025
+        </p>
+      </section>
+
+    </div>
+
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- LIGHTBOX PERBESAR FOTO MENU                                           -->
+  <!-- ===================================================================== -->
+  <div id="photo-lightbox" class="fixed inset-0 z-[90] hidden bg-black/92 backdrop-blur-md p-4 flex items-center justify-center" onclick="closePhotoLightbox()">
+    <div class="max-w-lg w-full bg-white text-obsidian rounded-3xl overflow-hidden border-2 border-white shadow-2xl" onclick="event.stopPropagation()">
+      <div class="relative bg-obsidian max-h-[65vh] overflow-hidden flex items-center justify-center">
+        <img id="lightbox-img" src="" alt="Preview Menu RUMAH COFFEE" class="w-full h-full max-h-[65vh] object-contain" />
+        <button
+          onclick="closePhotoLightbox()"
+          aria-label="Tutup Foto"
+          class="absolute top-3 right-3 w-9 h-9 rounded-full bg-white text-obsidian hover:bg-neutral-200 font-extrabold text-sm flex items-center justify-center shadow-lg"
+        >
+          ✕
+        </button>
+      </div>
+      <div class="p-4 flex items-center justify-between gap-3 bg-white">
+        <p id="lightbox-caption" class="text-xs sm:text-sm font-bold text-obsidian leading-snug"></p>
+        <span class="font-mono text-[10px] font-bold uppercase tracking-wider px-2.5 py-1 rounded-full bg-obsidian text-white shrink-0">
+          RUMAH COFFEE
+        </span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 2: TENTANG RUMAH COFFEE                                         -->
+  <!-- ===================================================================== -->
+  <div id="modal-profil" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm p-4 flex items-center justify-center" onclick="closeModal('modal-profil')">
+    <div class="bg-white text-obsidian w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border-2 border-white" onclick="event.stopPropagation()">
+      <div class="bg-obsidian text-white px-5 py-4 flex items-center justify-between">
+        <div>
+          <span class="font-mono text-[10px] font-bold uppercase tracking-widest text-neutral-400">Est. 2025 • Rasau Jaya</span>
+          <h3 class="font-extrabold text-lg">Tentang RUMAH COFFEE</h3>
+        </div>
+        <button onclick="closeModal('modal-profil')" aria-label="Tutup Profil" class="w-8 h-8 rounded-full bg-white/15 hover:bg-white hover:text-obsidian flex items-center justify-center text-sm font-bold transition-colors">✕</button>
+      </div>
+
+      <div class="p-5 space-y-3.5 text-xs sm:text-sm text-neutral-700 leading-relaxed max-h-[80vh] overflow-y-auto">
+        <p>
+          <strong>RUMAH COFFEE (Est. 2025)</strong> berlokasi di <strong>Jl. Jenderal Sudirman, Desa Rasau Jaya Satu, Kecamatan Rasau Jaya, Kabupaten Kubu Raya</strong> sebagai tempat bersantai, berkumpul, maupun bekerja dengan nyaman.
+        </p>
+
+        <div class="bg-neutral-100 border border-neutral-300 rounded-2xl p-3.5 space-y-2.5 text-xs">
+          <div class="flex justify-between gap-2">
+            <span class="text-neutral-500 font-medium">Berdiri</span>
+            <span class="font-extrabold text-obsidian text-right">Akhir Des 2025 / Awal Jan 2026</span>
+          </div>
+          <div class="flex justify-between gap-2 border-t border-neutral-300 pt-2">
+            <span class="text-neutral-500 font-medium">Pendiri / Pemilik</span>
+            <span class="font-extrabold text-obsidian text-right">Sugiarto</span>
+          </div>
+          <div class="flex justify-between gap-2 border-t border-neutral-300 pt-2">
+            <span class="text-neutral-500 font-medium">Diresmikan Oleh</span>
+            <span class="font-extrabold text-obsidian text-right">Bupati Kubu Raya, H. Sujiwo, S.E., M.Sos.</span>
+          </div>
+          <div class="flex justify-between gap-2 border-t border-neutral-300 pt-2">
+            <span class="text-neutral-500 font-medium">Jam Operasional</span>
+            <span class="font-extrabold text-obsidian text-right">Setiap Hari • 09.00 – 23.00 WIB</span>
+          </div>
+          <div class="flex justify-between gap-2 border-t border-neutral-300 pt-2">
+            <span class="text-neutral-500 font-medium">WhatsApp Pemesanan</span>
+            <span class="font-extrabold text-obsidian text-right">0896-5586-5685</span>
+          </div>
+        </div>
+
+        <button
+          onclick="closeModal('modal-profil'); openPdfMenuBook();"
+          class="w-full py-3 rounded-2xl bg-obsidian hover:bg-neutral-800 text-white font-extrabold text-xs tracking-wide transition-colors"
+        >
+          Buka Daftar Menu (12 Halaman) →
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- MODAL 3: SHARE SHEET UNTUK SETIAP TAUTAN                              -->
+  <!-- ===================================================================== -->
+  <div id="modal-share" class="fixed inset-0 z-50 hidden bg-black/85 backdrop-blur-sm p-4 flex items-end sm:items-center justify-center" onclick="closeModal('modal-share')">
+    <div class="bg-white text-obsidian w-full max-w-sm rounded-3xl p-5 shadow-2xl border-2 border-white space-y-4" onclick="event.stopPropagation()">
+      <div class="flex items-center justify-between">
+        <div>
+          <p class="font-mono text-[10px] font-bold uppercase tracking-widest text-neutral-500">Bagikan Tautan</p>
+          <h4 id="share-sheet-title" class="font-extrabold text-sm sm:text-base text-obsidian mt-0.5">RUMAH COFFEE Rasau Jaya</h4>
+        </div>
+        <button onclick="closeModal('modal-share')" class="w-8 h-8 rounded-full bg-neutral-100 hover:bg-neutral-200 flex items-center justify-center text-xs font-bold">✕</button>
+      </div>
+
+      <div class="bg-neutral-100 border border-neutral-300 rounded-xl px-3 py-2.5 flex items-center justify-between gap-2">
+        <span id="share-sheet-url" class="text-xs text-neutral-700 truncate font-mono">https://rumahcoffee.id</span>
+        <button onclick="copyShareUrl()" class="shrink-0 px-3 py-1.5 rounded-lg bg-obsidian text-white text-xs font-bold">
+          Salin
+        </button>
+      </div>
+
+      <div class="grid grid-cols-2 gap-2.5">
+        <a id="share-open-direct" href="#" target="_blank" rel="noopener noreferrer" class="py-3 px-3 rounded-xl bg-neutral-100 hover:bg-neutral-200 border border-obsidian text-obsidian font-bold text-xs text-center">
+          Buka Tautan ↗
+        </a>
+        <a id="share-wa-direct" href="#" target="_blank" rel="noopener noreferrer" class="py-3 px-3 rounded-xl bg-obsidian hover:bg-neutral-800 text-white font-bold text-xs text-center">
+          Bagikan ke WA ↗
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- ===================================================================== -->
+  <!-- JAVASCRIPT INTERAKTIF                                                 -->
+  <!-- ===================================================================== -->
+  <script>
+    let currentShareLink = '';
+    let pageObserver = null;
+
+    // Fallback SVG otomatis jika foto gagal dimuat offline
+    function handleMenuImgError(imgEl, labelText) {
+      imgEl.onerror = null;
+      const safeLabel = (labelText || 'RUMAH COFFEE').replace(/[<>&"']/g, '');
+      const svgFallback = `<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+        <rect width="600" height="400" fill="#F5F5F5"/>
+        <circle cx="300" cy="175" r="52" fill="none" stroke="#0A0A0A" stroke-width="4"/>
+        <path d="M275 165h50c0 22-10 34-25 34s-25-12-25-34z" fill="#0A0A0A"/>
+        <path d="M265 204h70" stroke="#0A0A0A" stroke-width="4" stroke-linecap="round"/>
+        <text x="300" y="270" fill="#0A0A0A" font-family="sans-serif" font-weight="bold" font-size="22" text-anchor="middle">${safeLabel}</text>
+        <text x="300" y="298" fill="#525252" font-family="monospace" font-size="14" text-anchor="middle">RUMAH COFFEE • EST. 2025</text>
+      </svg>`;
+      imgEl.src = 'data:image/svg+xml;charset=utf-8,' + encodeURIComponent(svgFallback);
+    }
+
+    // Lightbox klik-perbesar foto hidangan & minuman
+    function openPhotoLightbox(wrapperEl) {
+      const img = wrapperEl.querySelector('img');
+      if (!img) return;
+      const caption = wrapperEl.getAttribute('data-caption') || img.alt || 'Menu RUMAH COFFEE';
+      document.getElementById('lightbox-img').src = img.src;
+      document.getElementById('lightbox-caption').textContent = caption;
+      document.getElementById('photo-lightbox').classList.remove('hidden');
+    }
+
+    function closePhotoLightbox() {
+      document.getElementById('photo-lightbox').classList.add('hidden');
+    }
+
+    // =========================================================================
+    // 1-TAP BUKA / TUTUP TAMPILAN FILE PDF 12 HALAMAN APA ADANYA
+    // =========================================================================
+    function openPdfMenuBook() {
+      const overlay = document.getElementById('pdf-book-overlay');
+      if (!overlay) return;
+      overlay.classList.remove('hidden');
+      overlay.scrollTop = 0;
+      document.body.style.overflow = 'hidden';
+      updateActivePageIndicator(1);
+      setupPdfPageObserver();
+    }
+
+    function closePdfMenuBook() {
+      const overlay = document.getElementById('pdf-book-overlay');
+      if (!overlay) return;
+      overlay.classList.add('hidden');
+      document.body.style.overflow = '';
+      if (window.location.hash === '#menu') {
+        history.replaceState(null, '', window.location.pathname + window.location.search);
+      }
+    }
+
+    // Memperbarui indikator halaman "1 / 12" saat digulir
+    function updateActivePageIndicator(pageNum) {
+      const indicator = document.getElementById('pdf-page-indicator');
+      if (indicator) {
+        indicator.textContent = `${pageNum} / 12`;
+      }
+    }
+
+    // IntersectionObserver untuk memantau halaman PDF yang aktif
+    function setupPdfPageObserver() {
+      const overlay = document.getElementById('pdf-book-overlay');
+      if (!overlay) return;
+
+      if (pageObserver) {
+        pageObserver.disconnect();
+      }
+
+      const pages = document.querySelectorAll('#pdf-pages-container section[data-page]');
+      pageObserver = new IntersectionObserver(
+        (entries) => {
+          let bestEntry = null;
+          entries.forEach(entry => {
+            if (entry.isIntersecting) {
+              if (!bestEntry || entry.intersectionRatio > bestEntry.intersectionRatio) {
+                bestEntry = entry;
+              }
+            }
+          });
+          if (bestEntry) {
+            const pageNum = Number(bestEntry.target.dataset.page);
+            if (pageNum) updateActivePageIndicator(pageNum);
+          }
+        },
+        {
+          root: overlay,
+          rootMargin: '-15% 0px -45% 0px',
+          threshold: [0.1, 0.35, 0.6]
+        }
+      );
+
+      pages.forEach(p => pageObserver.observe(p));
+    }
+
+    // =========================================================================
+    // SHARE SHEET, MODAL & CLIPBOARD HELPERS
+    // =========================================================================
+    function sharePageLink() {
+      copyToClipboard(window.location.href, 'Tautan @rumahcoffeeid berhasil disalin!');
+    }
+
+    function openShareSheet(title, url) {
+      currentShareLink = url;
+      document.getElementById('share-sheet-title').textContent = title;
+      document.getElementById('share-sheet-url').textContent = url;
+      document.getElementById('share-open-direct').href = url;
+      document.getElementById('share-wa-direct').href = 'https://wa.me/?text=' + encodeURIComponent(`${title}\n${url}`);
+      openModal('modal-share');
+    }
+
+    function copyShareUrl() {
+      copyToClipboard(currentShareLink, 'Tautan berhasil disalin!');
+    }
+
+    function openModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      }
+    }
+
+    function closeModal(id) {
+      const el = document.getElementById(id);
+      if (el) {
+        el.classList.add('hidden');
+        const pdfOpen = !document.getElementById('pdf-book-overlay').classList.contains('hidden');
+        if (!pdfOpen) {
+          document.body.style.overflow = '';
+        }
+      }
+    }
+
+    function copyToClipboard(text, message) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.style.position = 'fixed';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      try {
+        document.execCommand('copy');
+        showToast(message);
+      } catch (err) {
+        showToast('Gagal menyalin tautan.');
+      }
+      document.body.removeChild(ta);
+    }
+
+    let toastTimer;
+    function showToast(msg) {
+      const toast = document.getElementById('toast');
+      document.getElementById('toast-msg').textContent = msg;
+      toast.classList.remove('opacity-0', '-translate-y-4');
+      toast.classList.add('opacity-100', 'translate-y-0');
+
+      clearTimeout(toastTimer);
+      toastTimer = setTimeout(() => {
+        toast.classList.remove('opacity-100', 'translate-y-0');
+        toast.classList.add('opacity-0', '-translate-y-4');
+      }, 2200);
+    }
+
+    // Dukungan tombol Escape & hash #menu
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        const lightbox = document.getElementById('photo-lightbox');
+        if (lightbox && !lightbox.classList.contains('hidden')) {
+          closePhotoLightbox();
+          return;
+        }
+        ['modal-lokasi', 'modal-profil', 'modal-share'].forEach(closeModal);
+        const pdfOverlay = document.getElementById('pdf-book-overlay');
+        if (pdfOverlay && !pdfOverlay.classList.contains('hidden')) {
+          closePdfMenuBook();
+        }
+      }
+    });
+
+    window.addEventListener('hashchange', () => {
+      if (window.location.hash === '#menu') {
+        openPdfMenuBook();
+      }
+    });
+
+    window.addEventListener('DOMContentLoaded', () => {
+      if (window.location.hash === '#menu') {
+        openPdfMenuBook();
+      }
+    });
+  </script>
+</body>
+</html>
